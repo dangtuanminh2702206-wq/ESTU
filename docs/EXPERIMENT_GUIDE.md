@@ -62,6 +62,10 @@ Giữ K = H = 32, cache chung 4 KiB và mỗi PE có 1 lane MAC và 1 lane AND. 
 python scripts/plot_results.py --studies-only --input docs/benchmarks/summary.csv --output results/figures
 ```
 
+## Cấu hình tổng hợp A–D
+
+Chạy `python build.py --study controlled` để tạo 2 hình 22 và 23. [Điều kiện và kết quả](benchmarks/README.md).
+
 ## Quick và full DSE
 
 ```powershell
@@ -69,9 +73,9 @@ python scripts/run_experiments.py --quick --output results/dse_quick
 python scripts/run_experiments.py --full --output results/dse
 ```
 
-Chế độ nhanh chạy 7 cấu hình ở T = 10. Chế độ đầy đủ chạy 62 cấu hình duy nhất.
+Chế độ nhanh chạy 7 cấu hình ở T = 10. Chế độ đầy đủ chạy 66 cấu hình duy nhất.
 Hai nhóm mới dùng lại 4 cấu hình đã có (`pe8`, `pe16`, `ws_local32`, `ws_local64`).
-Tổng số cấu hình bằng 47 + 6 + 13 − 4 = 62. Mỗi cấu hình chỉ chạy một lần trong cùng một đợt khảo sát.
+Tổng số cấu hình bằng 47 + 6 + 13 − 4 + 4 (A–D) = 66. Mỗi cấu hình chỉ chạy một lần trong cùng một đợt khảo sát.
 Runner không ghi đè kết quả đã tồn tại. Tất cả cấu hình dùng cùng input, weights,
 datatype và mạng. T ngắn kiểm tra prefix golden; T=200 kiểm tra đủ 380.000 giá trị.
 Các cấu hình không vượt kiểm chứng phải ghi FAIL, không được đưa vào điểm dữ liệu PASS.

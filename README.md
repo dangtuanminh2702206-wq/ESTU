@@ -6,7 +6,7 @@ Chương trình thực hiện 26 phép xử lý của ESTU theo từng bước t
 
 32 spike đầu vào → embedding 64 → attention 4 head × 16 → MLP 128 → 13 đầu ra. Mỗi mẫu có tối đa 200 bước thời gian.
 
-[Kết quả kiểm chứng và dữ liệu dùng trong báo cáo](docs/evidence/README.md) · [Bảng 62 cấu hình](docs/evidence/run62/experiment_results.csv) · [Kết quả theo từng op](docs/evidence/run62/experiment_op_results.csv)
+[Kết quả kiểm chứng và dữ liệu dùng trong báo cáo](docs/evidence/README.md) · [Bảng 66 cấu hình](docs/evidence/run66/experiment_results.csv) · [Kết quả theo từng op](docs/evidence/run66/experiment_op_results.csv)
 
 ## 1. Chạy thử
 
@@ -73,9 +73,13 @@ Lệnh đầu bổ sung kiểm tra dịch bit và tràn số nguyên có dấu. 
 
 Trong repo gốc, `Main_ESTU/scripts/Python/InstructionGenerator/instr_mem.txt` lưu ngưỡng 3820 cho op20 và 4610 cho op22. Notebook chuyển sang số nguyên bằng cách bỏ phần lẻ, lần lượt được 3819 và 4609. Mô hình C làm tròn theo vi mã. Mô hình Python trong `tests/reference.py` dùng cùng quy tắc. Mẫu 200 bước cho cùng đầu ra theo cả hai cách, nên `tests/test_core.c` kiểm tra thêm điện thế ngay dưới và tại mỗi ngưỡng. Phần cứng ESTU dùng điện thế 20 bit. Mô hình số nguyên dùng int16 và int32, vì vậy đối chiếu trên một mẫu chưa xác nhận tương đương toàn bộ RTL.
 
-## 4. Khảo sát 62 cấu hình
+## 4. Khảo sát 66 cấu hình
 
-Hai thực nghiệm chính tìm hiểu cách chọn kích thước tile cho PE Array và dung lượng bộ đệm khi giữ trọng số cục bộ (Weight Stationary, WS).
+[Bốn cấu hình A–D](docs/benchmarks/README.md) dùng cùng PE Array 16×16 và cùng dung lượng bộ nhớ. Từ A đến D, số bước PE giảm 46,56% và tổng lưu lượng DRAM giảm 66,41%. Kết quả áp dụng cho một mẫu tham chiếu trên mô hình phần mềm.
+
+Chạy riêng A–D bằng `python build.py --study controlled`. [Bảng kết quả](docs/benchmarks/controlled.csv) · [DRAM và bước PE](docs/benchmarks/22_controlled_dram_steps.png) · [Số lần gọi và tỷ lệ sử dụng PE](docs/benchmarks/23_controlled_calls_utilization.png)
+
+Hai khảo sát còn lại tìm hiểu cách chọn kích thước tile cho PE Array và dung lượng bộ đệm khi giữ trọng số cục bộ (Weight Stationary, WS).
 
 | Thực nghiệm | Phạm vi | Kết quả trên mẫu 200 bước |
 |---|---|---|
@@ -94,8 +98,8 @@ Lệnh này biên dịch mô hình C, kiểm tra 19 cấu hình ở 200 bước 
 | Mục đích | Lệnh | Thư mục mặc định |
 |---|---|---|
 | Chạy thử 7 cấu hình ở 10 bước | `python build.py --experiments --quick` | `results/dse_quick/` |
-| Chạy đủ 62 cấu hình và vẽ 21 hình | `python build.py --experiments --jobs 2` | `results/dse/` |
-| Vẽ lại riêng hai hình từ CSV có sẵn | `python scripts/plot_results.py --studies-only --input docs/benchmarks/summary.csv --output results/figures` | `results/figures/` theo lệnh |
+| Chạy đủ 66 cấu hình và vẽ 23 hình | `python build.py --experiments --jobs 2` | `results/dse/` |
+| Vẽ lại 4 hình từ CSV có sẵn | `python scripts/plot_results.py --studies-only --input docs/benchmarks/summary.csv --output results/figures` | `results/figures/` theo lệnh |
 
 Nếu thư mục khảo sát đã có dữ liệu, thêm `--results-dir results/run2` vào lệnh `build.py` để giữ lần chạy trước. Mặc định các cấu hình chạy lần lượt. Tùy chọn `--jobs` cho phép chạy song song.
 

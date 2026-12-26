@@ -12,7 +12,16 @@ def pe_tile_id(width, tile_m):
 
 PE_IDS = tuple(pe_tile_id(n, m) for n in PE_WIDTHS for m in TILE_M)
 WS_IDS = tuple(f'ws_local{kb}' for kb in WS_CAPACITIES)
-STUDIES = {'pe-tile': PE_IDS, 'ws-buffer': WS_IDS, 'both': PE_IDS + WS_IDS}
+# A → B: tăng M. B → C: đổi dataflow. C → D: tăng K.
+# Các điểm dùng chung PE 16×16, 1 lane, H=32, cache 4 KiB và local buffer 64 KiB.
+CONTROLLED = {
+    'fixed_a': (8, 32, 'baseline'),
+    'fixed_b': (16, 32, 'baseline'),
+    'fixed_c': (16, 32, 'ws'),
+    'fixed_d': (16, 64, 'ws'),
+}
+FIXED_IDS = tuple(CONTROLLED)
+STUDIES = {'controlled': FIXED_IDS, 'pe-tile': PE_IDS, 'ws-buffer': WS_IDS, 'both': PE_IDS + WS_IDS}
 
 
 def check_conditions(rows):
@@ -22,6 +31,14 @@ def check_conditions(rows):
     for r in rows:
         key = r['config_id']
         width, tile, local = int(r['pe_rows']), int(r['tile_m']), int(r['local_buffer_kb'])
+        if key in CONTROLLED:
+            expected = (16, 16, 64, 32, 4, 1, 1, 200)
+            actual = tuple(int(r[k]) for k in ('pe_rows', 'pe_cols', 'local_buffer_kb',
+                           'history_tile', 'buffer_kb', 'mac_lanes_per_pe',
+                           'and_lanes_per_pe', 'timesteps'))
+            if actual != expected or (tile, int(r['tile_k']), r['dataflow'].lower()) != CONTROLLED[key]:
+                raise ValueError(f'Unexpected controlled configuration: {key}')
+            continue
         if key in PE_IDS:
             valid = (r['dataflow'].lower() == 'baseline' and local == 8
                      and width in PE_WIDTHS and tile in TILE_M and key == pe_tile_id(width, tile))
@@ -75,4 +92,19 @@ def study_report(by_id):
         lines += ['', f"Dung lượng nhỏ nhất đạt lưu lượng thấp nhất trong nhóm là "
                   f"**{best['local_buffer_kb']} KiB** với {dram_mb(best):.6f} MB đọc và ghi.",
                   '', '![Bộ đệm WS](plots/21_ws_buffer_threshold.png)']
+    if all(key in by_id for key in FIXED_IDS):
+        group = [by_id[key] for key in FIXED_IDS]
+        check_conditions(group)
+        lines += ['', '## So sánh A–D trên cùng phần cứng mô phỏng', '',
+                  'PE 16×16, 1 lane, H = 32, cache 4 KiB, local buffer 64 KiB, 200 timestep. '
+                  'A và B thay M. B và C thay dataflow. C và D thay K.', '',
+                  '| Điểm | Dataflow | M | K | Load | Compute | Store | Đọc MB | Ghi MB | Bước PE | PE utilization |',
+                  '|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|']
+        for name, r in zip('ABCD', group):
+            lines.append(f"| {name} | {r['dataflow']} | {r['tile_m']} | {r['tile_k']} | "
+                         f"{r['load_calls']} | {r['compute_tile_calls']} | {r['write_calls']} | "
+                         f"{int(r['dram_read_bytes'])/1e6:.6f} | {int(r['dram_write_bytes'])/1e6:.6f} | "
+                         f"{r['pe_compute_steps']} | {float(r['pe_utilization']):.2%} |")
+        lines += ['', '![DRAM và PE](plots/22_controlled_dram_steps.png)',
+                  '', '![Lượt gọi và utilization](plots/23_controlled_calls_utilization.png)']
     return lines

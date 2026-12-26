@@ -90,6 +90,10 @@ def configurations():
         if kb not in (32, 64):
             result.append(replace(base, config_id=f'ws_local{kb}', factor='ws_threshold',
                                   dataflow='ws', local_buffer_kb=kb))
+    for key, (m, k, flow) in studies.CONTROLLED.items():
+        result.append(replace(base, config_id=key, factor='controlled',
+                              tile_m=m, tile_k=k, dataflow=flow,
+                              pe_rows=16, pe_cols=16, local_buffer_kb=64))
     assert len({c.config_id for c in result}) == len(result)
     assert len({replace(c, config_id='', factor='') for c in result}) == len(result)
     return result
@@ -329,7 +333,7 @@ def main():
     mode.add_argument('--quick', action='store_true', help='7 cấu hình T10.')
     mode.add_argument('--full', action='store_true', help=f'Toàn bộ {len(CONFIGS)} cấu hình.')
     mode.add_argument('--study', choices=studies.STUDIES,
-                      help='Chỉ chạy nhóm PE × tile, bộ đệm WS hoặc cả hai ở T=200.')
+                      help='Chọn nhóm khảo sát ở T=200. controlled giữ nguyên phần cứng khi đổi M, WS và K.')
     parser.add_argument('--only', choices=[c.config_id for c in CONFIGS])
     parser.add_argument('--output', type=Path, default=ROOT/'results/dse')
     parser.add_argument('--keep-csv', action='store_true')
@@ -391,7 +395,7 @@ def main():
             row = {**asdict(config), **summary, 'compared_values': count, 'mismatches': 0,
                    'verification': 'PASS', 'independent_cache_replay': 'PASS',
                    'independent_pe_mapping': 'PASS', 'independent_dataflow_replay': 'PASS'}
-            if config.config_id in studies.PE_IDS:
+            if config.config_id in studies.PE_IDS + studies.FIXED_IDS:
                 active, _, _ = studies.slot_breakdown(row)
                 assert abs(active - 100*summary['pe_utilization']) < 1e-7, config.config_id
             rows.append(row)

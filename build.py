@@ -20,7 +20,7 @@ def main():
     parser.add_argument('--experiments', action='store_true')
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('--quick', action='store_true', help='DSE smoke suite thay cho --full.')
-    mode.add_argument('--study', choices=STUDIES, help='Chạy riêng một hoặc cả hai khảo sát T=200.')
+    mode.add_argument('--study', choices=STUDIES, help='Chạy nhóm khảo sát T=200, dùng controlled để so sánh A–D.')
     parser.add_argument('--jobs', type=int, help='Số cấu hình DSE chạy song song.')
     parser.add_argument('--results-dir', help='Thư mục DSE mới, giữ các lần chạy trước.')
     parser.add_argument('--sanitize', action='store_true',

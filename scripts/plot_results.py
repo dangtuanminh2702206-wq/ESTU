@@ -137,10 +137,73 @@ def plot_ws_capacity(rows):
     return fig, title
 
 
+def plot_controlled(rows):
+    """Đọc/ghi DRAM và số bước PE dưới cùng một giới hạn tài nguyên."""
+    title = 'So sánh bốn cấu hình trên cùng PE Array 16×16'
+    fig = study_figure('THỰC NGHIỆM A–D', title,
+                       '200 timestep, H = 32, cache 4 KiB, local buffer 64 KiB, một lane trên mỗi PE.',
+                       'Mỗi cặp liền nhau chỉ thay đổi M, dataflow hoặc K. Số bước PE là kết quả mô phỏng, chưa tính độ trễ bộ nhớ.')
+    labels = [f"{name}   {r['dataflow'].upper()}\nM={r['tile_m']}, K={r['tile_k']}"
+              for name, r in zip('ABCD', rows)]
+    ix = np.arange(len(rows))
+    ax = fig.add_axes([.067, .235, .393, .405])
+    pe = fig.add_axes([.555, .235, .397, .405])
+    reads = np.array([int(r['dram_read_bytes']) / 1e6 for r in rows])
+    writes = np.array([int(r['dram_write_bytes']) / 1e6 for r in rows])
+    steps = [int(r['pe_compute_steps']) for r in rows]
+    ax.bar(ix, reads, .60, color=COLORS[0], label='Đọc')
+    ax.bar(ix, writes, .60, bottom=reads, color=GOLD, label='Ghi')
+    ax.legend(loc='lower right', bbox_to_anchor=(1.02, 1.01), ncol=2,
+              frameon=False, fontsize=12, handlelength=1)
+    pe.bar(ix, steps, .60, color=TEAL)
+    for panel, values, caption, digits in (
+            (ax, reads + writes, 'DRAM (MB)', 3), (pe, steps, 'Số bước PE', 0)):
+        panel.set_title(caption, loc='left', pad=23, color=INK, fontsize=17, weight='bold')
+        panel.set_xticks(ix, labels, fontsize=11, color=INK)
+        panel.tick_params(axis='x', pad=9, length=0)
+        panel.grid(axis='y', color='#dee7ee')
+        panel.spines[['left', 'bottom']].set_visible(False)
+        panel.set_ylim(0, max(values)*1.20)
+        for j, val in enumerate(values):
+            panel.text(j, val + max(values)*.028, vn(val, digits), ha='center',
+                       fontsize=13, color=INK, weight='bold')
+    return fig, title
+
+
+def plot_controlled_calls(rows):
+    title = 'Số lần gọi theo tile và tỷ lệ sử dụng PE'
+    fig = study_figure('THỰC NGHIỆM A–D', title,
+                       'Cùng 200 timestep, PE 16×16, cache 4 KiB, local buffer 64 KiB, H = 32.',
+                       'Compute tính theo tile, gồm cả Sum và LIF. PE utilization chỉ tính các phép Dense, QK và Score × V trên PE.')
+    ax = fig.add_axes([.071, .23, .50, .41])
+    pe = fig.add_axes([.65, .23, .30, .41])
+    ix = np.arange(len(rows))
+    for i, (key, label, color) in enumerate((('load_calls', 'Load', COLORS[0]),
+                                             ('compute_tile_calls', 'Compute', TEAL),
+                                             ('write_calls', 'Store', '#ac2746'))):
+        vals = [int(r[key]) for r in rows]
+        ax.bar(ix+(i-1)*.255, vals, .242, color=color, label=label)
+    ax.legend(loc='lower left', bbox_to_anchor=(0, 1.02), ncol=3, frameon=False, fontsize=13)
+    ax.set_ylabel('Số lần gọi', fontsize=13)
+    vals = [100*float(r['pe_utilization']) for r in rows]
+    pe.bar(ix, vals, .62, color=TEAL)
+    pe.set_title('PE utilization (%)', fontsize=17, pad=22, color=INK, weight='bold')
+    pe.set_ylim(0, 100)
+    for i, val in enumerate(vals):
+        pe.text(i, val+2, vn(val, 2)+'%', ha='center', fontsize=12, weight='bold', color=INK)
+    for panel in (ax, pe):
+        panel.set_xticks(ix, list('ABCD'), fontsize=14, weight='bold')
+        panel.grid(axis='y', color='#dee7ee')
+    fig.text(.055, .116, 'A  Baseline M=8, K=32        B  Baseline M=16, K=32        C  WS M=16, K=32        D  WS M=16, K=64', fontsize=15, color=INK)
+    return fig, title
+
+
 def save_studies(by_id, output, manifest):
     for name, keys, draw in (
             ('20_pe_tile_utilization', studies.PE_IDS, plot_pe_tiles),
-            ('21_ws_buffer_threshold', studies.WS_IDS, plot_ws_capacity)):
+            ('21_ws_buffer_threshold', studies.WS_IDS, plot_ws_capacity),
+            ('22_controlled_dram_steps', studies.FIXED_IDS, plot_controlled),
+            ('23_controlled_calls_utilization', studies.FIXED_IDS, plot_controlled_calls)):
         if not all(key in by_id for key in keys):
             manifest['skipped'].append({'plot': name, 'reason': 'Incomplete study'})
             continue
@@ -168,7 +231,7 @@ def main():
     parser.add_argument('--op-input', type=Path, help='Mặc định: experiment_op_results.csv cạnh input.')
     parser.add_argument('--output', type=Path, help='Mặc định: plots/ trong thư mục DSE đầu vào.')
     parser.add_argument('--studies-only', action='store_true',
-                        help='Chỉ vẽ hai khảo sát PE × tile và WS từ bảng tổng hợp.')
+                        help='Vẽ các nhóm khảo sát đầy đủ từ bảng tổng hợp.')
     args = parser.parse_args()
     if args.input.is_dir():
         args.input = args.input/'experiment_results.csv'
