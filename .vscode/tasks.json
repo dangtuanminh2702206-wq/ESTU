@@ -1,0 +1,79 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "ESTU: build",
+            "type": "process",
+            "command": "python",
+            "args": ["build.py"],
+            "options": {"cwd": "${workspaceFolder}"},
+            "group": {"kind": "build", "isDefault": true},
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "ESTU: test",
+            "type": "process",
+            "command": "python",
+            "args": ["build.py", "--test"],
+            "options": {"cwd": "${workspaceFolder}"},
+            "group": "test",
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "ESTU: run 200 timesteps",
+            "type": "process",
+            "command": "${workspaceFolder}/build/estu_sim",
+            "windows": {"command": "${workspaceFolder}/build/estu_sim.exe"},
+            "args": ["data", "200", "--input", "binary", "--no-trace"],
+            "options": {"cwd": "${workspaceFolder}"},
+            "dependsOn": "ESTU: build",
+            "problemMatcher": []
+        },
+        {
+            "label": "ESTU: experiments",
+            "type": "process",
+            "command": "python",
+            "args": ["build.py", "--experiments", "--results-dir", "results/dse_${input:runName}"],
+            "options": {"cwd": "${workspaceFolder}"},
+            "group": "test",
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "ESTU: Tile x PE + WS (T=200)",
+            "type": "process",
+            "command": "python",
+            "args": ["build.py", "--study", "both", "--results-dir", "results/dse_${input:runName}"],
+            "options": {"cwd": "${workspaceFolder}"},
+            "group": "test",
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "ESTU: DSE quick",
+            "type": "process",
+            "command": "python",
+            "args": ["build.py", "--experiments", "--quick", "--results-dir", "results/dse_quick_${input:runName}"],
+            "options": {"cwd": "${workspaceFolder}"},
+            "group": "test",
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "ESTU: plot DSE results",
+            "type": "process",
+            "command": "python",
+            "args": ["scripts/plot_results.py", "--input", "results/dse_${input:runName}"],
+            "options": {"cwd": "${workspaceFolder}"},
+            "problemMatcher": []
+        },
+        {
+            "label": "ESTU: build debug",
+            "type": "process",
+            "command": "python",
+            "args": ["build.py", "--debug"],
+            "options": {"cwd": "${workspaceFolder}"},
+            "problemMatcher": ["$gcc"]
+        }
+    ],
+    "inputs": [
+        {"id": "runName", "type": "promptString", "description": "Tên lần chạy mới, ví dụ run2", "default": "run2"}
+    ]
+}

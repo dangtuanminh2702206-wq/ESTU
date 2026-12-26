@@ -1,0 +1,10 @@
+{
+  "official_commit": "68f4a04b1548ec64d318ba5e21f85bb7bec03d2a",
+  "timesteps": 200,
+  "official_op_output_values": 249400,
+  "independent_python_potentials": 130600,
+  "mismatches": 0,
+  "raw_and_binary_modes_equal": true,
+  "golden_sha256": "a6c906a18778322e1d8d5223ced13e14ab3fb164734bdfbaf155ab1615c72315",
+  "scope": "one published input/weights/configuration window"
+}

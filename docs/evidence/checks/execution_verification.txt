@@ -1,0 +1,6 @@
+PASS per-function/per-element/per-block counters from independent ESTU dimensions.
+PASS every load/compute/write shape, dtype, range, bytes and trace count.
+PASS independent Python LRU replay matches every op DRAM byte/fill/writeback count.
+PASS checkpoints and trace do not perturb modeled cache/DRAM metrics.
+PASS tail tiles M7/K19/H23 and invalid configuration rejection.
+PASS independently replayed trace rejects internally consistent +64-byte report corruption.

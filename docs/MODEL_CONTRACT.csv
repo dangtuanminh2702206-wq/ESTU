@@ -1,0 +1,27 @@
+op,name,input_tensor,input_dtype,input_shape,weight_shape_out_in,output_tensor,output_dtype,output_shape,potential_dtype,notes
+0,Embedding projection,input,spike,1x32,64x32,embedding0,spike,1x64,i16,Dense current i32 then LIF
+1,Embedding RPE,embedding0,spike,1x64,64x64,embedding1,spike,1x64,i16,
+2,Sum,embedding0 + embedding1,spike,1x64,,X,i16,1x64,,0..2
+3,Query,X,i16,1x64,64x64,Q,spike,1x64,i16,
+4,Key,X,i16,1x64,16x64,K_history head0 timestep t,spike,1x16,i16,Includes current token
+5,Key,X,i16,1x64,16x64,K_history head1 timestep t,spike,1x16,i16,Includes current token
+6,Key,X,i16,1x64,16x64,K_history head2 timestep t,spike,1x16,i16,Includes current token
+7,Key,X,i16,1x64,16x64,K_history head3 timestep t,spike,1x16,i16,Includes current token
+8,QK,Q_head + K_history,spike,1x16 + Lx16,,QK_scores head0,i8,1xL,,L=t+1; scores 0..16
+9,QK,Q_head + K_history,spike,1x16 + Lx16,,QK_scores head1,i8,1xL,,L=t+1; scores 0..16
+10,QK,Q_head + K_history,spike,1x16 + Lx16,,QK_scores head2,i8,1xL,,L=t+1; scores 0..16
+11,QK,Q_head + K_history,spike,1x16 + Lx16,,QK_scores head3,i8,1xL,,L=t+1; scores 0..16
+12,Value,X,i16,1x64,16x64,V_history head0 timestep t,spike,1x16,i16,
+13,Value,X,i16,1x64,16x64,V_history head1 timestep t,spike,1x16,i16,
+14,Value,X,i16,1x64,16x64,V_history head2 timestep t,spike,1x16,i16,
+15,Value,X,i16,1x64,16x64,V_history head3 timestep t,spike,1x16,i16,
+16,Attention x V,QK_scores + V_history,i8 + spike,1xL + Lx16,,attention_output head0,spike,1x16,i16,Shared potential vector16; no softmax or scaling
+17,Attention x V,QK_scores + V_history,i8 + spike,1xL + Lx16,,attention_output head1,spike,1x16,i16,Shared potential vector16; no softmax or scaling
+18,Attention x V,QK_scores + V_history,i8 + spike,1xL + Lx16,,attention_output head2,spike,1x16,i16,Shared potential vector16; no softmax or scaling
+19,Attention x V,QK_scores + V_history,i8 + spike,1xL + Lx16,,attention_output head3,spike,1x16,i16,Shared potential vector16; no softmax or scaling
+20,Output projection,attention_output flattened,spike,1x64,64x64,projection,spike,1x64,i16,Binary input uses gated-add Dense
+21,Residual,X + projection,i16 + spike,1x64,,residual1,i16,1x64,,0..3
+22,MLP1,residual1,i16,1x64,128x64,mlp1,spike,1x128,i16,
+23,MLP2,mlp1,spike,1x128,64x128,mlp2,spike,1x64,i16,
+24,Residual,residual1 + mlp2,i16 + spike,1x64,,residual2,i16,1x64,,0..4
+25,Classifier,residual2,i16,1x64,13x64,class_spikes,spike,1x13,i32,

@@ -1,0 +1,10 @@
+{
+    "workbench.editorAssociations": {
+        "*.bin": "hexEditor.hexedit"
+    },
+    "hexeditor.defaultEndianness": "little",
+    "C_Cpp.default.cStandard": "c11",
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/include"
+    ]
+}

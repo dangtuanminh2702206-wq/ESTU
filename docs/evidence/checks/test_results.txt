@@ -1,0 +1,45 @@
+Build PASS: build/estu_sim.exe
+PASS Dense, Sum, QK and attention with hand-calculated examples.
+PASS LIF sequence, equality/reset, negative voltage, int16 narrowing and int32 wrap.
+PASS raw quantization ties-to-even and rejected non-finite/dimension input.
+PASS microcode op20/op22 thresholds, subthreshold state and reset at equality.
+PASS public inference API at T=200, all spike counts and tie-breaking.
+PASS timestep ordering, atomic input validation, reset and inference API.
+PASS raw preprocessing matches all 6400 official encoded input bits.
+PASS WS reloads modified data on the second call (60 loads, no stale tile).
+PASS real IS/WS/OS schedules, exact hand-matrix calls, true psum spills, bounded local storage, immutable WS reuse/invalidation and mutable K/V safety.
+PASS hand-checked LRU order, dirty writeback, write allocation, tail lines and observer isolation.
+PASS actual tiled Dense data path, call counts and modeled DRAM bytes for two cache capacities.
+PASS LIF arithmetic/bit/compare/short-circuit counts, negative values and int16/int32 wrap.
+PASS PE Dense hand arithmetic, incoming accumulators, tail/zero slots and bytes.
+PASS PE SIMD widths 1/2/4 and 13-output tail on a 16-row array.
+PASS PE QK AND lanes 1/2/4, zero bits still compute AND/add, byte output.
+PASS PE Attention zero masks, live accumulation and one real dispatch trace event.
+PASS T=1: 13 official classifier bits matched.
+PASS T=2: 26 official classifier bits matched.
+PASS T=10: 130 official classifier bits matched.
+PASS T=200: 2600 official classifier bits matched.
+PASS all ops: 249400 upstream outputs + 130600 independent Python potentials.
+PASS 17 input/output collision cases without modifying the inputs.
+PASS raw input mode: all op outputs and potentials match binary input mode.
+PASS raw row width, invalid tokens, CRLF, tabs and final line without newline.
+PASS auto reports the selected source and explains the binary fallback.
+PASS invalid raw, binary length, non-binary spike and NaN layer scale rejected.
+PASS injected mismatch detected: {'t': '3', 'op': '12', 'kind': 'potential', 'head': '0', 'index': '2', 'valid_length': '1', 'dtype': 'INT', 'expected': '-2528', 'actual': '-2527'}
+PASS invalid CLI arguments rejected.
+PASS per-function/per-element/per-block counters from independent ESTU dimensions.
+PASS every load/compute/write shape, dtype, range, bytes and trace count.
+PASS independent Python LRU replay matches every op DRAM byte/fill/writeback count.
+PASS checkpoints and trace do not perturb modeled cache/DRAM metrics.
+PASS tail tiles M7/K19/H23 and invalid configuration rejection.
+PASS independently replayed trace rejects internally consistent +64-byte report corruption.
+PASS DSE baseline: full golden prefix, cache/local/PE independent replay.
+PASS DSE os: full golden prefix, cache/local/PE independent replay.
+PASS DSE is: full golden prefix, cache/local/PE independent replay.
+PASS DSE is_spill: full golden prefix, cache/local/PE independent replay.
+PASS DSE ws_small: full golden prefix, cache/local/PE independent replay.
+PASS DSE ws_resident: full golden prefix, cache/local/PE independent replay.
+PASS DSE tail: full golden prefix, cache/local/PE independent replay.
+PASS DSE observer isolation, arithmetic invariants, invalid configurations and negative traces.
+PASS PE x tile and WS groups, slot accounting, traffic and invalid inputs.
+PASS mismatch reporting: two differing rows, first position and null for setup errors.

@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.bin binary
+# Preserve the exact golden CSV (CRLF) for the SHA-256 check.
+tests/data/golden_official.csv -text -diff
+tests/data/golden_official.csv linguist-generated=true

@@ -1,0 +1,30 @@
+# Compiled programs and intermediate files
+/build/
+/estu_sim
+*.exe
+*.o
+*.obj
+*.out
+*.pdb
+*.dSYM/
+
+# Logs and generated reports
+/results/
+/backup/
+/readable_txt/*.txt
+!/readable_txt/raw_input.txt
+*.log
+*.zip
+*.csv.gz
+
+# Python and workstation settings
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.env
+.DS_Store
+Thumbs.db
+.vscode/c_cpp_properties.json
+.vscode/launch.json

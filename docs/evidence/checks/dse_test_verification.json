@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "timesteps": 10,
+  "configurations": [
+    {
+      "config": "baseline",
+      "status": "PASS",
+      "timesteps": 10,
+      "mismatches": 0,
+      "cache_replay": "PASS",
+      "local_replay": "PASS",
+      "pe_replay": "PASS"
+    },
+    {
+      "config": "os",
+      "status": "PASS",
+      "timesteps": 10,
+      "mismatches": 0,
+      "cache_replay": "PASS",
+      "local_replay": "PASS",
+      "pe_replay": "PASS"
+    },
+    {
+      "config": "is",
+      "status": "PASS",
+      "timesteps": 10,
+      "mismatches": 0,
+      "cache_replay": "PASS",
+      "local_replay": "PASS",
+      "pe_replay": "PASS"
+    },
+    {
+      "config": "is_spill",
+      "status": "PASS",
+      "timesteps": 10,
+      "mismatches": 0,
+      "cache_replay": "PASS",
+      "local_replay": "PASS",
+      "pe_replay": "PASS"
+    },
+    {
+      "config": "ws_small",
+      "status": "PASS",
+      "timesteps": 10,
+      "mismatches": 0,
+      "cache_replay": "PASS",
+      "local_replay": "PASS",
+      "pe_replay": "PASS"
+    },
+    {
+      "config": "ws_resident",
+      "status": "PASS",
+      "timesteps": 10,
+      "mismatches": 0,
+      "cache_replay": "PASS",
+      "local_replay": "PASS",
+      "pe_replay": "PASS"
+    },
+    {
+      "config": "tail",
+      "status": "PASS",
+      "timesteps": 10,
+      "mismatches": 0,
+      "cache_replay": "PASS",
+      "local_replay": "PASS",
+      "pe_replay": "PASS"
+    }
+  ],
+  "observer_isolation": "PASS",
+  "negative_pe_trace": "PASS",
+  "negative_local_trace": "PASS",
+  "invalid_configurations": "PASS",
+  "output_path_collisions": "PASS",
+  "mismatches": 0
+}

@@ -1,0 +1,16 @@
+PASS Dense, Sum, QK and attention with hand-calculated examples.
+PASS LIF sequence, equality/reset, negative voltage, int16 narrowing and int32 wrap.
+PASS raw quantization ties-to-even and rejected non-finite/dimension input.
+PASS microcode op20/op22 thresholds, subthreshold state and reset at equality.
+PASS public inference API at T=200, all spike counts and tie-breaking.
+PASS timestep ordering, atomic input validation, reset and inference API.
+PASS raw preprocessing matches all 6400 official encoded input bits.
+PASS WS reloads modified data on the second call (60 loads, no stale tile).
+PASS real IS/WS/OS schedules, exact hand-matrix calls, true psum spills, bounded local storage, immutable WS reuse/invalidation and mutable K/V safety.
+PASS hand-checked LRU order, dirty writeback, write allocation, tail lines and observer isolation.
+PASS actual tiled Dense data path, call counts and modeled DRAM bytes for two cache capacities.
+PASS LIF arithmetic/bit/compare/short-circuit counts, negative values and int16/int32 wrap.
+PASS PE Dense hand arithmetic, incoming accumulators, tail/zero slots and bytes.
+PASS PE SIMD widths 1/2/4 and 13-output tail on a 16-row array.
+PASS PE QK AND lanes 1/2/4, zero bits still compute AND/add, byte output.
+PASS PE Attention zero masks, live accumulation and one real dispatch trace event.

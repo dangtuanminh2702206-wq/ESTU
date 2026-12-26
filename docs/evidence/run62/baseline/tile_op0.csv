@@ -1,0 +1,5 @@
+t,op,head,stage,function,tensor,rows,cols,dtype,offset_bytes,stride_bytes,elements,logical_bytes,a_shape,b_shape,out_shape,config_id,dataflow,tensor_role,tile_index,pe_rows,pe_cols,mac_lanes,and_lanes
+0,0,-1,load,estu_load_tensor,input_000,1,32,spike,0,32,32,32,,,,baseline,baseline,input,0,1,1,1,1
+0,0,-1,load,estu_load_tensor,W_emb_proj,8,32,i8,0,32,256,256,,,,baseline,baseline,weight,0,1,1,1,1
+0,0,-1,compute,compute_dense_spike_tile,-,0,0,-,0,0,0,0,1x32,8x32,8x1,baseline,baseline,compute,1,1,1,1,1
+0,0,-1,write,estu_store_tensor,current,1,8,i32,0,32,8,32,,,,baseline,baseline,accumulator,1,1,1,1,1

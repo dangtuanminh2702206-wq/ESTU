@@ -1,0 +1,12 @@
+PASS T=1: 13 official classifier bits matched.
+PASS T=2: 26 official classifier bits matched.
+PASS T=10: 130 official classifier bits matched.
+PASS T=200: 2600 official classifier bits matched.
+PASS all ops: 249400 upstream outputs + 130600 independent Python potentials.
+PASS 17 input/output collision cases without modifying the inputs.
+PASS raw input mode: all op outputs and potentials match binary input mode.
+PASS raw row width, invalid tokens, CRLF, tabs and final line without newline.
+PASS auto reports the selected source and explains the binary fallback.
+PASS invalid raw, binary length, non-binary spike and NaN layer scale rejected.
+PASS injected mismatch detected: {'t': '3', 'op': '12', 'kind': 'potential', 'head': '0', 'index': '2', 'valid_length': '1', 'dtype': 'INT', 'expected': '-2528', 'actual': '-2527'}
+PASS invalid CLI arguments rejected.

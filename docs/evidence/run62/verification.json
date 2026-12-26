@@ -1,0 +1,2071 @@
+{
+  "status": "PASS",
+  "mode": "full",
+  "planned_configurations": 62,
+  "verified_configurations": 62,
+  "configurations": [
+    {
+      "config_id": "baseline",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 25684610,
+          "compressed_bytes": 1759723,
+          "uncompressed_sha256": "771c6194bec5704863dc8cf88bc73979fb79b4c6d3e0afa6c7a46dc9317143a7"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3745905,
+          "compressed_bytes": 236483,
+          "uncompressed_sha256": "036c33df6165ac31e7b3aed37a9216483e4c2be8ba4658a7b9c1371be3c8e16d"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 148503,
+          "compressed_bytes": 13313,
+          "uncompressed_sha256": "a6d7ba301f35f5fb7ddd43c300e7fdbd572ba0aa765854e3a3e3f94b73a79c70"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "m4",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 47473195,
+          "compressed_bytes": 3279296,
+          "uncompressed_sha256": "d713b3b2bb53065a5688b07a9d09992432b705c6113a51b321d4bd05e452c875"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 6784171,
+          "compressed_bytes": 410686,
+          "uncompressed_sha256": "bfb5e763bf5c0872244a1f1232b7badd4c5807e68b688d5de2279a9c4dbb2bb1"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 136479,
+          "compressed_bytes": 13371,
+          "uncompressed_sha256": "2aed49b27088250ba93cd3db066a1043eb7486b4b92369ab4acd72455d69ec86"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "m16",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 12928598,
+          "compressed_bytes": 965184,
+          "uncompressed_sha256": "bf1ce2acbda8cc5fa53119e4ba426edee0431ad5025de7f18b827658122188c7"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 1943595,
+          "compressed_bytes": 143734,
+          "uncompressed_sha256": "c0dd1e499bbe77c346a4e8209f6fac00e49a07a5d4d16b619d9ec832638882af"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 137791,
+          "compressed_bytes": 13206,
+          "uncompressed_sha256": "b3e9233ddde71579f95741d5ac95d5cef8d10d7e12b61eb9889cb1191ec76f6e"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "m32",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 8808381,
+          "compressed_bytes": 709017,
+          "uncompressed_sha256": "5fef7fe9fe2bcc9ed44e7d7e1a014ca0e0ffff5bb2bd3f178329078ff1b50270"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 1413462,
+          "compressed_bytes": 115529,
+          "uncompressed_sha256": "d43997048cdc27d9636b7539a8f3159adf47e877673203179ce35699efa1f8e1"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 137515,
+          "compressed_bytes": 13050,
+          "uncompressed_sha256": "832c81177b2bcf651caa16b32778c137398fc2b29ece193642cb22f66707e239"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "k16",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 34202857,
+          "compressed_bytes": 2368622,
+          "uncompressed_sha256": "efcbdaa775bdf1314bddc462b1133f272e3fac3753948cfba69fa0cec164a56a"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 6344762,
+          "compressed_bytes": 374020,
+          "uncompressed_sha256": "27f5e6e87b1f356b0b079388ff197880fb701db3c4979e25e1ed2f398dbe4993"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 137959,
+          "compressed_bytes": 13286,
+          "uncompressed_sha256": "40c4e8e059ef597127a0758c2c5e7a0f108b5df557316e7a3681784f0f1a6bb8"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "k64",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 19899582,
+          "compressed_bytes": 1446243,
+          "uncompressed_sha256": "726c224747c18829111435fc5fb9696b257a193f826f8fa145a4a8bb6267e216"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 2245470,
+          "compressed_bytes": 170204,
+          "uncompressed_sha256": "eb398ccc4b75efa5f1f671e10fabcbcbf47f664bac7d8eac421177150313b8fd"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 137891,
+          "compressed_bytes": 13200,
+          "uncompressed_sha256": "6c65003e60a34870f395fdaec1cb1b6f7a9bb60b4249ae3a826d8c02b3637834"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "k128",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 19605057,
+          "compressed_bytes": 1421168,
+          "uncompressed_sha256": "a8c803400844e8cf4ae556fc57162948b8d72511aec8fca7ef1e800f9c8a840f"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 2128463,
+          "compressed_bytes": 164467,
+          "uncompressed_sha256": "07acb8ee9da9e0ca729f01d1c087337e1f82acf7162a15778bf3123f6d1d7210"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 139995,
+          "compressed_bytes": 13333,
+          "uncompressed_sha256": "b25dfd170ccd33c962c4495f94bbccd1c0069d7a10eec3ba2c6faf4f3c41343f"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "h8",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 31013242,
+          "compressed_bytes": 2250921,
+          "uncompressed_sha256": "6d153767fd6d8b983590573c3b00608414b54bda98acda26b476785b7adc49b2"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 5249254,
+          "compressed_bytes": 335847,
+          "uncompressed_sha256": "e2ad75ba6c5cf9822d40699b1700b87e878326c73bf13e9e08c1955b4229101c"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 616431,
+          "compressed_bytes": 41814,
+          "uncompressed_sha256": "6c12a4846a2a0376f88f750c9f9270c4b19f79a6f685d347288dffa6378f7d7e"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "h16",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 26846503,
+          "compressed_bytes": 1916286,
+          "uncompressed_sha256": "c1f04f134b3b0bb94a583e54a9dd7dc1626820ac4507cecf53df63f194f96cd4"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 4171355,
+          "compressed_bytes": 271670,
+          "uncompressed_sha256": "813eb703e44f5608b5807c43ad8c576865e4b78fc2c8057ded074ad53f9a8059"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 300631,
+          "compressed_bytes": 23444,
+          "uncompressed_sha256": "ce090c4d0ffee6f6c872ab9caf601d6783e6863eb84e3af9b76204e985db8540"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "h64",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 23315580,
+          "compressed_bytes": 1657133,
+          "uncompressed_sha256": "687e2417c5426b8ef4c85ca8b4a19639b820a0345109d8d4481cee4f6e26907b"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3234734,
+          "compressed_bytes": 215399,
+          "uncompressed_sha256": "f6dde8990b9d208032982adb22f8bc31fa0075cdf69558c9fe9509861615c64c"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 56927,
+          "compressed_bytes": 7024,
+          "uncompressed_sha256": "76cf682531f8e13876ece1636d7648ec73d53caeb6412bda78f1ac3cbca91fd3"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "h128",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 23003692,
+          "compressed_bytes": 1613326,
+          "uncompressed_sha256": "844f3535e0f11ea5a78982b9b937720dff1955349a26c53a7b04c048a81aad8a"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3123285,
+          "compressed_bytes": 205043,
+          "uncompressed_sha256": "745d406ac68371d1459a1d6898ed1e2501850fc33cdde32f9238b3d48dc65978"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 19347,
+          "compressed_bytes": 2673,
+          "uncompressed_sha256": "f51ae2e93c27a0e1042db6e8610c2422bd8bbbbb73e7d45e7b0dec01586ce27d"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "h200",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 22728648,
+          "compressed_bytes": 1586810,
+          "uncompressed_sha256": "db24272293f68e4507eee1cda9e387936b18539278c99261ea5e7ffce5ee3e26"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3049775,
+          "compressed_bytes": 198381,
+          "uncompressed_sha256": "e33920b57cf959e64984cde906cd2593c0a86096c478141acd0e22fb330288b2"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 151,
+          "compressed_bytes": 139,
+          "uncompressed_sha256": "970b130f7f3c834001fdc2b0580898082c33b2371f5b1ab4e16d1b9ecbc0d73d"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "buffer1",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 25446002,
+          "compressed_bytes": 1748059,
+          "uncompressed_sha256": "7c6854273411ad75a74cf47f0c40ace5590c85fecb365c51c227b25720e12305"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3705969,
+          "compressed_bytes": 236695,
+          "uncompressed_sha256": "863d316e0fad3ea7ea92c5cdb6441ac73c076dc564cbd63d898f368928042101"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 146391,
+          "compressed_bytes": 13310,
+          "uncompressed_sha256": "a4de471b59e0a59c581062e6d188ae2db1585f395da9f16d9616d329387f682a"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "buffer16",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 25684610,
+          "compressed_bytes": 1762785,
+          "uncompressed_sha256": "9686e2e42c3607539a1137ea65be147127786d3b997d0d7f9c1cb190175775a2"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3745905,
+          "compressed_bytes": 236527,
+          "uncompressed_sha256": "0549dec8fd3114ce2fbbda1fca23181885f5776272eb46ef93e7e963f2c0966d"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 148503,
+          "compressed_bytes": 13317,
+          "uncompressed_sha256": "8cdc6bb112e3241b16b43936212cddb0980bf7dfb60e34452ab3e9e52a496279"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "buffer32",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 25684610,
+          "compressed_bytes": 1763001,
+          "uncompressed_sha256": "22dc81f6bae501e810e36d5d687804552db458405c5fa07b92515e736de54f3d"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3745905,
+          "compressed_bytes": 236528,
+          "uncompressed_sha256": "c2f17524a145530143beafdad51bcb7414a7477066826c8eb479077285d22b7d"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 148503,
+          "compressed_bytes": 13315,
+          "uncompressed_sha256": "1bddcf412825c56a7b3b985d85a76161da8f789523011e0388892ca02c339b66"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "buffer64",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 25684610,
+          "compressed_bytes": 1762748,
+          "uncompressed_sha256": "d95126c3e51d5772440876117ed88d5da2ba74c05595ec58972934fda2808291"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3745905,
+          "compressed_bytes": 236528,
+          "uncompressed_sha256": "82c98072bc8f5c7400d5d3f0669cad090c2eed6239eb13649ae8352823cb2b2a"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 148503,
+          "compressed_bytes": 13320,
+          "uncompressed_sha256": "2af7fef9ca0de32c490c5c45ec78b3e2ad62ab7bae12b4b738ec8bc1525b4ee8"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "mac2",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 24730178,
+          "compressed_bytes": 1748243,
+          "uncompressed_sha256": "b0562b62eb7a62f84faa2c6bc813e0715244eedc6c26e0a8e91bf4c4c9edea0b"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3618697,
+          "compressed_bytes": 244034,
+          "uncompressed_sha256": "dabfbf81209c60e50dffff56a9f88df9f915332fe1f447b9a9fe21490f546375"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 140055,
+          "compressed_bytes": 13345,
+          "uncompressed_sha256": "3a0232eb86c5f8197afb61f672ca8008633bfc7a6615b596cd41b70aa9cccdd8"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "mac4",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 24730178,
+          "compressed_bytes": 1748173,
+          "uncompressed_sha256": "306bff42c026c50f6748aeafd9d752b396982b20c59f8f3b0d006061c3a5ca77"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3584218,
+          "compressed_bytes": 244754,
+          "uncompressed_sha256": "62daeefd4201498677e66ca50905fb1dc11e1d15eef8257d018cf75e8a10bbe9"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 140055,
+          "compressed_bytes": 13344,
+          "uncompressed_sha256": "11f03689da3bc623b636529c7c2d37c30b249a0025f91fd6ff52e1f491c908df"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "and2",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 24730178,
+          "compressed_bytes": 1747900,
+          "uncompressed_sha256": "281ecf860e3f0999d1fc4255dc0ee7659d7ebe20a73b083fa63ffbbe563784dd"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3591457,
+          "compressed_bytes": 237583,
+          "uncompressed_sha256": "37ae31f0289a5d2ab355b3d70388a3e46e8956544a8d2b8705f016e01d307645"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 140055,
+          "compressed_bytes": 13344,
+          "uncompressed_sha256": "e85d48bad9a28de66436649ff1cca4dee66f1bf150ec88795ba9cb87620c68f4"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "and4",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 24730178,
+          "compressed_bytes": 1747911,
+          "uncompressed_sha256": "3051e531323705ee21b292c08906310494c2f524faddbbf7263de089e93abd25"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3591265,
+          "compressed_bytes": 238058,
+          "uncompressed_sha256": "277d64c049ec5398d9b197b2ba9493b1bb0d219ca00e58fe2fce3557090640ce"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 140055,
+          "compressed_bytes": 13343,
+          "uncompressed_sha256": "b6e134f15b3460435d7b4311ffa962830db70688681527ad8804322c6bd1d6ae"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "t1",
+      "status": "PASS",
+      "timesteps": 1,
+      "compared_values": 1502,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 107450,
+          "compressed_bytes": 8356,
+          "uncompressed_sha256": "0e0f49dc84723eb6e2a104e3cb40ece6ceff3fad8098733d7a3d10bccaf5aa92"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 14384,
+          "compressed_bytes": 1147,
+          "uncompressed_sha256": "f7082fc35dd9665ac5ab9dff8b149756e11f3cea9826432797f7865c319fa9e0"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 151,
+          "compressed_bytes": 139,
+          "uncompressed_sha256": "970b130f7f3c834001fdc2b0580898082c33b2371f5b1ab4e16d1b9ecbc0d73d"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 44097,
+          "compressed_bytes": 6772,
+          "uncompressed_sha256": "abb52d6e6c698bc6d5ed5594d84ca0add9acd045b57ec4df2a61e216d1848f69"
+        }
+      ]
+    },
+    {
+      "config_id": "t10",
+      "status": "PASS",
+      "timesteps": 10,
+      "compared_values": 15200,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 1094950,
+          "compressed_bytes": 79494,
+          "uncompressed_sha256": "6b49b4678161b51907d8a1ab8c6ae66d6df84b2547c56afcb2ffdc58a3ca8fe3"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 145448,
+          "compressed_bytes": 9818,
+          "uncompressed_sha256": "1441be43a7299ec24a68a28bab3513c452494c7c4369addcf9fe0a7325df224f"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 151,
+          "compressed_bytes": 139,
+          "uncompressed_sha256": "970b130f7f3c834001fdc2b0580898082c33b2371f5b1ab4e16d1b9ecbc0d73d"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 446878,
+          "compressed_bytes": 71826,
+          "uncompressed_sha256": "b131172efd69a4c58090ece2fc1381c5bb10c8a894a5bcefe05055f443204101"
+        }
+      ]
+    },
+    {
+      "config_id": "t50",
+      "status": "PASS",
+      "timesteps": 50,
+      "compared_values": 80000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 5621372,
+          "compressed_bytes": 402547,
+          "uncompressed_sha256": "6f7f8d8f9f0e67ce9517d9d73aa6ddb94deb32d6ef6ffe658c7a751dc80e8836"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 757869,
+          "compressed_bytes": 49492,
+          "uncompressed_sha256": "01e69d2eba096089c351363f16931f806da9af953af9a965e00868210b8b1145"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 4763,
+          "compressed_bytes": 827,
+          "uncompressed_sha256": "76e54ec9863bc957f08e6ee1fb626d42443b0bcbd2fb9f7d64d174dd27e726d3"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 2403121,
+          "compressed_bytes": 379642,
+          "uncompressed_sha256": "6e6a5cb3499b57fd817cae346e891282d8fede7408da5468afb5847494152264"
+        }
+      ]
+    },
+    {
+      "config_id": "t100",
+      "status": "PASS",
+      "timesteps": 100,
+      "compared_values": 170000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 11682870,
+          "compressed_bytes": 829263,
+          "uncompressed_sha256": "956a04967b7eb9b02a45de5c1efcc50ae075afa28c59230edebefd632e8267ce"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 1616507,
+          "compressed_bytes": 105903,
+          "uncompressed_sha256": "8f9cf188234b2b65dc73f08f3df238ff5b41b1aaa0148002b6a7295abbe06da8"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 28383,
+          "compressed_bytes": 3493,
+          "uncompressed_sha256": "8b8fd5a2f372bd48e236e3678e925a6cb011c434bc8d36c9a56c66b67714efe2"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 5101774,
+          "compressed_bytes": 801637,
+          "uncompressed_sha256": "b20683d39140d7281741d259b534ff938e813e9894ebf2675a1394071f3c4d6d"
+        }
+      ]
+    },
+    {
+      "config_id": "is",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 20184026,
+          "compressed_bytes": 1625433,
+          "uncompressed_sha256": "5d83522df16454fe3789cda57b5569203f64ec69661609f5bf8355c9aea2d090"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3266673,
+          "compressed_bytes": 231481,
+          "uncompressed_sha256": "16f735f7056e5127f764f3d9b2af8a112cf72f385ee0e16366eb98db3b2d047b"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 1997085,
+          "compressed_bytes": 192049,
+          "uncompressed_sha256": "3a1ce6b737b9ded817ea4bbb9d4028dc41e1f2cd059c5ba4c632837b83c73b38"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "ws",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 23000914,
+          "compressed_bytes": 1751883,
+          "uncompressed_sha256": "ea6fbcd8a08bd2e7531ffc4671694fe89025b8a0b0b46ed840b07cb84e816915"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3266673,
+          "compressed_bytes": 233589,
+          "uncompressed_sha256": "6deaf4abf6ba4a3fbf2233344824aa72c7c2e261d2b7268a3ad141b62bc48fc6"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 5107351,
+          "compressed_bytes": 549130,
+          "uncompressed_sha256": "c7f47623d5ee2eca7a64cc84a5aebdb3288e10a76a6f40a07bbc36096ff9279b"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "os",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 23000914,
+          "compressed_bytes": 1751661,
+          "uncompressed_sha256": "6d3dfc5ae1dca935aa8b0c96f85c8aaf18cba963e88d76489872f0a328becc61"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3266673,
+          "compressed_bytes": 233592,
+          "uncompressed_sha256": "7ccaea0d2f75a3884ea26c85bf7a8d8396d400b597ffd8c34a4e0d9b463f8d77"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 151,
+          "compressed_bytes": 139,
+          "uncompressed_sha256": "970b130f7f3c834001fdc2b0580898082c33b2371f5b1ab4e16d1b9ecbc0d73d"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "pe2",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 24491570,
+          "compressed_bytes": 1746059,
+          "uncompressed_sha256": "305d7ed270858561c0bf4620298e9952859f41356f458d9cbaaae5510e43e36f"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3549021,
+          "compressed_bytes": 242149,
+          "uncompressed_sha256": "96b4cadf34c55bf441fcd05883a67d131fdc4bfd4671bde2695f64bb0753cc27"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 137943,
+          "compressed_bytes": 13175,
+          "uncompressed_sha256": "43fee2b0789543eabbe29bf0cb329a0750f7456cda2f4abf5355010c09041aa1"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "pe4",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 24491570,
+          "compressed_bytes": 1741361,
+          "uncompressed_sha256": "e4d4c7c630b9029194324f086b4aafe244fc7b8b3f6ee96b3cbe80df4ec2f81e"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3547306,
+          "compressed_bytes": 244786,
+          "uncompressed_sha256": "c243992d97a0a9119cfde56ce2ee2545eeebc9954f56eb100b3fac04fe5cb0ab"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 137943,
+          "compressed_bytes": 13175,
+          "uncompressed_sha256": "b308641961908790d97029653de5a70284f53b8f0c0648692cf0c3d3c2e60302"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "pe8",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 24491570,
+          "compressed_bytes": 1754839,
+          "uncompressed_sha256": "11052b3e51114bc511030f6e776aabca8a50a6d9448b00d52c0e11c0387ec90b"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3509678,
+          "compressed_bytes": 244876,
+          "uncompressed_sha256": "bbe1a445524f2085032ea59e5200a3903e6bbc18075dea78bee76185d90366b1"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 137943,
+          "compressed_bytes": 13175,
+          "uncompressed_sha256": "6aadfcb86766109c2dfe5e5fb9c7cbeb115bd967c5f53c88da7ca5d2e6f9dd8b"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "pe16",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 25207394,
+          "compressed_bytes": 1760254,
+          "uncompressed_sha256": "e8d0a0d48567cc971f7e304aa2036866a20c823d4c6fcde6bde199547dc18e8b"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3664750,
+          "compressed_bytes": 247480,
+          "uncompressed_sha256": "18ab91ef6267fb1758d04eebbd8c1246513933de2e8b348c9907a19b249d5c50"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 140055,
+          "compressed_bytes": 13342,
+          "uncompressed_sha256": "a05183d3b250670f4b8add94d06211fc6bebcc0435393732af67041b74d1d405"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "pe2x8",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 24968786,
+          "compressed_bytes": 1747348,
+          "uncompressed_sha256": "5f7bcba6234b4b42feca46d6f98759fef03a865d6131072e6e106b678fe3b1eb"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3628030,
+          "compressed_bytes": 246999,
+          "uncompressed_sha256": "058e5acbaff18679b88bab07207b58e9264bfaf1c38080727169508dc3f27343"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 142167,
+          "compressed_bytes": 13342,
+          "uncompressed_sha256": "b07ac60ae8ffe5bedd907726774b113952065a490e9704f76f03aa768d75daa6"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "pe8x2",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 24968786,
+          "compressed_bytes": 1746247,
+          "uncompressed_sha256": "b89ff89351bd6e69a8b2a3733ec025d6f07d8f3510e64364287ad61b2493ce2a"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3626117,
+          "compressed_bytes": 243310,
+          "uncompressed_sha256": "baa6e5263f62e0179f8c3640d9795170e2fb9708cea99fd4471534db6556d4e0"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 142167,
+          "compressed_bytes": 13342,
+          "uncompressed_sha256": "c721af7d4525cba411240ac4d7520bede25e8135509323697ff3a36c9e3848cc"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "lanes4",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 25207394,
+          "compressed_bytes": 1750733,
+          "uncompressed_sha256": "b03ac9835420e75a30874578e0bf48c783e3eb5ac8aba091bad732fe616f8e4b"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3669194,
+          "compressed_bytes": 246075,
+          "uncompressed_sha256": "afb9ee8f7d7e91145c6715eed159d17cf3d76f84e84e613cb7acd176955f7b90"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 144279,
+          "compressed_bytes": 13320,
+          "uncompressed_sha256": "323a0bc2373a574468296ab42d5886734e6dbeafb902c086b80b2b786c16a81c"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "ws_local1",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 24685954,
+          "compressed_bytes": 1755402,
+          "uncompressed_sha256": "fed792038ba7b91e29e97d114a6285ba34f54576fe9a16faf8e2921821b9fad7"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3546225,
+          "compressed_bytes": 236035,
+          "uncompressed_sha256": "6e8cc37d1519f1337d7bf71d2f144839dfe1eaacb009ca71380732561035a3ab"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 5536044,
+          "compressed_bytes": 550359,
+          "uncompressed_sha256": "e824e84528b7c61061fa70cda20e6ea68d8f316716e34049833dacf4c83e565e"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "ws_local4",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 24685954,
+          "compressed_bytes": 1755546,
+          "uncompressed_sha256": "eb986bd6c683dccebded2da90e1344545b66c6b363479bc47deabfe2c416dd1e"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3546225,
+          "compressed_bytes": 236035,
+          "uncompressed_sha256": "d4df7873fb12d48b6dc80d3b750022ef45635a4d0ce264c64d5c67ec2d5d4c63"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 5606278,
+          "compressed_bytes": 567549,
+          "uncompressed_sha256": "6c03232bbe6c1aa34cbec5b2def980a79dd9fbc1937add2a0f9904c51cd31032"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "ws_local16",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 24926674,
+          "compressed_bytes": 1757708,
+          "uncompressed_sha256": "fee1a5c6719f5ccc86dc5731aa75d074ccd9a89bed6cf4d671c9e13b2b84ba0a"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3586161,
+          "compressed_bytes": 236500,
+          "uncompressed_sha256": "8ef3dd24320fcd114f75162ad5e321c122f2979be92f83a98e8beccefcb5506f"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 5815902,
+          "compressed_bytes": 571527,
+          "uncompressed_sha256": "ea988b052d6722a2340a9178487382b5f3ef50e3284f1dbfbacac9d269daf7e6"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "ws_local32",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 24926674,
+          "compressed_bytes": 1758614,
+          "uncompressed_sha256": "cc2e05c1e626e11fc890d20ec5c2972c5c68643f93645ad1d7279acc84a03323"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3586161,
+          "compressed_bytes": 236501,
+          "uncompressed_sha256": "2bf3a2d4e6675685d499f135cd7ff2570fb5016d5c17c1d7a1c8c8d6e2cfb40d"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 5811087,
+          "compressed_bytes": 570584,
+          "uncompressed_sha256": "4d9bf486d7ff6c03f5f3dff2ec3b654487ea5013eabbd1244a1a3c8827e04f76"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "ws_local64",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 21790089,
+          "compressed_bytes": 1460660,
+          "uncompressed_sha256": "c33cdbc518488f1ba6c4a8746309b01b3686d12984e154c52ba4ac0767862c3b"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3586161,
+          "compressed_bytes": 236501,
+          "uncompressed_sha256": "fdb70465d727dca2f48a297f8fbfdfc5f1087af161fa7266bfdb287908f0ea87"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 3231018,
+          "compressed_bytes": 295000,
+          "uncompressed_sha256": "d792d0bcbccb7195313870cd45cf01815a68c9d9046901d593d5c3f0beadab1a"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "baseline_local64",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 27593474,
+          "compressed_bytes": 1789879,
+          "uncompressed_sha256": "db9a424948f545c6189b9ddedf39ece9ad35e775de5c0f69eabcc81bf5e64fb3"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 4065393,
+          "compressed_bytes": 239240,
+          "uncompressed_sha256": "dd2c191c0ad74252a9cee997227c7da8a770aa59aafca3c718fcfa1b8bc6e3a2"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 167511,
+          "compressed_bytes": 13482,
+          "uncompressed_sha256": "08954b06ec2c100d4c18a4a9c35f4c8a2c9f5b0f460b78b04151419ba49b829f"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "is_local64",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 21869594,
+          "compressed_bytes": 1603062,
+          "uncompressed_sha256": "3e63cc774cf02f74ec7aa83f5890955cbd379b909e5e7938dc63d9067b8c952e"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3586161,
+          "compressed_bytes": 234507,
+          "uncompressed_sha256": "ba047b51e9175526e5ddb95c441b795c7a7266b58d230ed1c4cdb7c7fd8b66f3"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 2301501,
+          "compressed_bytes": 199431,
+          "uncompressed_sha256": "bd2dae1eb756696448b179b7f9d7e430afd5a964a4469f14a8624886e349340e"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "os_local64",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 24926674,
+          "compressed_bytes": 1757376,
+          "uncompressed_sha256": "1760ec6edcf838572f6dad7f08054f30c15d7b58b48d8b2445e2dce35f8e8b4d"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3586161,
+          "compressed_bytes": 236502,
+          "uncompressed_sha256": "f8401b2e8ea2508f0105a9756594cbf34a067a1e7e709c5f2bca4ccca3be6064"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 151,
+          "compressed_bytes": 139,
+          "uncompressed_sha256": "970b130f7f3c834001fdc2b0580898082c33b2371f5b1ab4e16d1b9ecbc0d73d"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "is_spill1",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 11608839,
+          "compressed_bytes": 910318,
+          "uncompressed_sha256": "c4e4494b4dc6da6c2469bd729671892966dce1b43df1eddf3e8d4cddafb63fd3"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 2282513,
+          "compressed_bytes": 161690,
+          "uncompressed_sha256": "f54f2ced7bde69831811ca66479ad84867d7423f4e7536c0b6459a597f961d81"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 1169087,
+          "compressed_bytes": 111172,
+          "uncompressed_sha256": "2c8993786920ef2e7deed0abae86d6be7c5cba3eb559327554119c2d54578bc1"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "is_spill2",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 11097338,
+          "compressed_bytes": 882524,
+          "uncompressed_sha256": "426af7a38b52cfcbb83a603352f7679c98a2aaf84c6f6f18a38f4831c5102388"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 2282513,
+          "compressed_bytes": 161689,
+          "uncompressed_sha256": "26708920ddbfb1f3b6763ce4bbd15f3f7630c3a53f01294f21d640cd14261fac"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 851186,
+          "compressed_bytes": 83559,
+          "uncompressed_sha256": "99447b0241ea71f23e9606e3c5023f66e8a40be1de83650985a94dc86f74353a"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "combined_is",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 9505354,
+          "compressed_bytes": 732527,
+          "uncompressed_sha256": "148d972350867329af7a863fe6ee95e543c59c06f25b3579bed0f9b67215173a"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 1087231,
+          "compressed_bytes": 99377,
+          "uncompressed_sha256": "9eebc187c8f4f7a3b957a7259f891e80e8b545aac3089205e5feafe561b503b5"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 673050,
+          "compressed_bytes": 69069,
+          "uncompressed_sha256": "6d75da3fde5ecf683c23a8483e74c205cd1e20dc2675a3bac4b22637bad9ff76"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "combined_ws",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 9260078,
+          "compressed_bytes": 677888,
+          "uncompressed_sha256": "2d297ec3f990f324d88585047da2cbcdb9dd4938a5df775f3f92552c7b7331a4"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 1081361,
+          "compressed_bytes": 98981,
+          "uncompressed_sha256": "e175023b7e248efa978dd3a357230e4388e8fd0a50e80f2f489b9ff1c97dc825"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 962490,
+          "compressed_bytes": 96521,
+          "uncompressed_sha256": "5945082212a320e271e3cf8d1ff1f9d78640939a85d1a856e9586bd992221b6b"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "combined_os",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 10110935,
+          "compressed_bytes": 760607,
+          "uncompressed_sha256": "25ea77fcd63405db42d74cdf16301ff3a90bd24c352533e75f48d7e78761572d"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 1086624,
+          "compressed_bytes": 99637,
+          "uncompressed_sha256": "191b6c1efdf945b407474b7c0dc04ea6bb2bba66fa6fcc72f6fa5997e9698f58"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 151,
+          "compressed_bytes": 139,
+          "uncompressed_sha256": "970b130f7f3c834001fdc2b0580898082c33b2371f5b1ab4e16d1b9ecbc0d73d"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "pe8_m16",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 13425686,
+          "compressed_bytes": 969062,
+          "uncompressed_sha256": "cca8fa415a4dcd1caa33b59fb68b14bb3880813561256496de06e026cb33943a"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 2012823,
+          "compressed_bytes": 149773,
+          "uncompressed_sha256": "964cf5bd00890d51de9a9d03ec064141650035dcf79b0d614a0f9da56eefcf32"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 146239,
+          "compressed_bytes": 13268,
+          "uncompressed_sha256": "8812932cea60cc9458fbcae4cb0c1afdeefcfdc52a6a1540faacb8fe89417030"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "pe8_m32",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 9147069,
+          "compressed_bytes": 708261,
+          "uncompressed_sha256": "ba9b6c4c1d2688dc3a547fb063961d7706dc9500d91f7adf529f4eb20185cc91"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 1465136,
+          "compressed_bytes": 121024,
+          "uncompressed_sha256": "c174132aa10dd34ce9eded398cffc2ce287a954417c3087c51804c1e57daa9c3"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 145963,
+          "compressed_bytes": 13125,
+          "uncompressed_sha256": "5d4fd6f0d2ccfedc19171608f047f7cb96fc69479269fae11f6cd6071f82350b"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "pe16_m16",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 13798502,
+          "compressed_bytes": 979977,
+          "uncompressed_sha256": "b25c1eaa14672729b29c898cac85b51f3bbe5eb7bf9e4e093ef088ccaaa72087"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 2078533,
+          "compressed_bytes": 151642,
+          "uncompressed_sha256": "2a65f89bccf2d7e3441a14a68ba52e50986631b2e82323821656fde6d7f27cb8"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 148351,
+          "compressed_bytes": 13262,
+          "uncompressed_sha256": "d192503a95c52c3f36795f0a2a429b724f653c9ccdbaa960149aad30090ec4b0"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "pe16_m32",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 9401085,
+          "compressed_bytes": 714752,
+          "uncompressed_sha256": "ff0440f1376b1d2676a72121a96a7de9addfa85803bc04b540fc29b14c8ea216"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 1506654,
+          "compressed_bytes": 122157,
+          "uncompressed_sha256": "ac94f91aa9214746c8dcfbcd42e57d0762e4838e84e5ba606cb437947e4178a1"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 148075,
+          "compressed_bytes": 13113,
+          "uncompressed_sha256": "4fac623ee5ae2a484a685b6520144abe8e4d5bcc6992cfe489fdff7f6bdfbeaa"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "ws_local33",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 24926674,
+          "compressed_bytes": 1759247,
+          "uncompressed_sha256": "35772c2bcf571b10381b2d97214c2b888dfccb9dbc96b483e3fb930f21745bc5"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3586161,
+          "compressed_bytes": 236520,
+          "uncompressed_sha256": "276ca599fc69b68176f0db1f4e489ae4b323da3a71aa3fac78629ecae766bc28"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 5810774,
+          "compressed_bytes": 572048,
+          "uncompressed_sha256": "a66a6d8185bca05d2349e2e17f5caf4eff3d443d48af4f38aebfba30275fcfa4"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "ws_local34",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 24926674,
+          "compressed_bytes": 1759211,
+          "uncompressed_sha256": "07bbb553a396826151dfe945aeb53b0f5ab74140a83ac5079de0e9c2a3ec36bc"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3586161,
+          "compressed_bytes": 236501,
+          "uncompressed_sha256": "40ad3368dc4ad7d4bcd9780a0f7662def04e6087eaf341b45b8a2f33c425a9f1"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 5810446,
+          "compressed_bytes": 574940,
+          "uncompressed_sha256": "a30593b6b4a5895939b6a796ec569a75215f0575f6e161d66c558d6f3b98019f"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "ws_local35",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 24926674,
+          "compressed_bytes": 1759400,
+          "uncompressed_sha256": "6a8c5b8cbf74d07f0939d44ca928fdc5aa0afa0cbf783e3b8a6412b7f9fda692"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3586161,
+          "compressed_bytes": 236500,
+          "uncompressed_sha256": "e0c5405ad02de60989e9fe810a123809bce91835aeae18cdefd413412b540bd8"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 5810118,
+          "compressed_bytes": 570918,
+          "uncompressed_sha256": "a4254b470595025ac64ae7977a9ced4b581f4a724a51c749a855d6a6b248b653"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "ws_local36",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 24926674,
+          "compressed_bytes": 1758819,
+          "uncompressed_sha256": "05b3bf532b4322248094d48cba749a4e4ee08ca595377dfea8587d77af8f1226"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3586161,
+          "compressed_bytes": 236504,
+          "uncompressed_sha256": "37f5b87c651e345c4efd94807f8295392d5c7494ba1f18ec06e2e8ef1f10d28d"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 5809790,
+          "compressed_bytes": 571594,
+          "uncompressed_sha256": "dac2549e6dcc27d6bb5e16f8625d7dfcb4074c927470a34ff196dec4af068fd9"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "ws_local37",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 24926674,
+          "compressed_bytes": 1759229,
+          "uncompressed_sha256": "8046ae8cada6c9064bee9dfc978e37d205849a387be7bf99d1ca1c343eba6d19"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3586161,
+          "compressed_bytes": 236503,
+          "uncompressed_sha256": "75a3f003ba1c5cae82871f8c4ca682b7f540a5b20aaceaf47943a8eca3b43121"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 5809469,
+          "compressed_bytes": 566167,
+          "uncompressed_sha256": "80e09782ecfd6ed3cee1688b3df0a96a49cdc948f42018627572f3e7865f78b9"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "ws_local38",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 24926674,
+          "compressed_bytes": 1759217,
+          "uncompressed_sha256": "d5e33f8ba836643380243dc2ff43f54a884af377d369df45681dc7f09bb8ccc7"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3586161,
+          "compressed_bytes": 236516,
+          "uncompressed_sha256": "f9c9231fb3c31bc18eb2850d2ca06a3a3a0cea0b6847b5a05ed0b4802f4fa873"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 5809137,
+          "compressed_bytes": 564051,
+          "uncompressed_sha256": "ceb4340e24f8b8722576ca9e28dcc2ad2cc76121c5fdb64d54c148525bb67037"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "ws_local39",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 21844029,
+          "compressed_bytes": 1471855,
+          "uncompressed_sha256": "5d58fb335e5df54530c9f345e778ca5c5737bcd5e2ece19817eebc1d43f781bc"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3586161,
+          "compressed_bytes": 236506,
+          "uncompressed_sha256": "eb795e01ec9f553e55ab26782004a76833f2399809a32c4e81826d8810193e60"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 3275094,
+          "compressed_bytes": 300922,
+          "uncompressed_sha256": "7a6096dcd2cc59289e5672bae63073b6a94f2bfe71a90e5f60226f68ac5a8672"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "ws_local40",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 21790089,
+          "compressed_bytes": 1460862,
+          "uncompressed_sha256": "7e2ff92b81934fcf5b4096dfec66a5fffc11a955a58f2f7f46d90be01578e7c3"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3586161,
+          "compressed_bytes": 236500,
+          "uncompressed_sha256": "14d5a8487fb3c5ad8011c68ff8eb47481403cd4d90171059c0da280501cb9f37"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 3231018,
+          "compressed_bytes": 294782,
+          "uncompressed_sha256": "7c8058b5f5891dbafb63e7a7a96a03d1b3cbb340ea3287c771329c11ba0b82c8"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "ws_local41",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 21790089,
+          "compressed_bytes": 1461869,
+          "uncompressed_sha256": "a058666406be2239da2d6f853d95be1c16727b1e2bc7f483389c4d66730b279a"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3586161,
+          "compressed_bytes": 236511,
+          "uncompressed_sha256": "8dde638605bfb2fdc3d4b4fa7c53a3238b607baa5a8be1115c68ed675f64711f"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 3231018,
+          "compressed_bytes": 294814,
+          "uncompressed_sha256": "41cb1539251d7c72a83ab80093ee911a1ca49487dd6f4c3367a4ea14a4788f4d"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "ws_local42",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 21790089,
+          "compressed_bytes": 1461796,
+          "uncompressed_sha256": "e037dd9c252016deca3c8adf3c90648dbfc3985614bfb23c04ab5e16cb9e7580"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3586161,
+          "compressed_bytes": 236511,
+          "uncompressed_sha256": "60d7a7abcf40218c26aabf913889f8b4defa5f5d35d98fda91b7a1ec6cae0f7d"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 3231018,
+          "compressed_bytes": 294809,
+          "uncompressed_sha256": "2a9cb9e2858c6b59005ea82efe54e8a36da01e4f1b048ab8ca9469bb7c33458b"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    },
+    {
+      "config_id": "ws_local48",
+      "status": "PASS",
+      "timesteps": 200,
+      "compared_values": 380000,
+      "mismatches": 0,
+      "archives": [
+        {
+          "file": "execution_trace.csv.gz",
+          "uncompressed_bytes": 21790089,
+          "compressed_bytes": 1460768,
+          "uncompressed_sha256": "a7e898fc3e79dcf6cf6520d06f1f8f3d07e3a1bac6bd46544354981545f695ba"
+        },
+        {
+          "file": "pe_trace.csv.gz",
+          "uncompressed_bytes": 3586161,
+          "compressed_bytes": 236500,
+          "uncompressed_sha256": "ccd94b8ac9df0a5ce1d17dabecee3b4e38192cd67a7c9626de72133fe26cb516"
+        },
+        {
+          "file": "dataflow_trace.csv.gz",
+          "uncompressed_bytes": 3231018,
+          "compressed_bytes": 294826,
+          "uncompressed_sha256": "7c4d20727c3efd5ab2647f6d10decdb0b5ab4aac106cc540f25a8f0109fe1883"
+        },
+        {
+          "file": "checkpoints.csv.gz",
+          "uncompressed_bytes": 11609709,
+          "compressed_bytes": 1748912,
+          "uncompressed_sha256": "3dbcb88ac8763dfc2253834f3ba4fc9450f798e75bf6675061b251217377783f"
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "mismatches": 0,
+  "binary_sha256": "945983eed84c4d4337e11b8d49be230124bd14be5ced55ee64359c2123f7217e",
+  "golden_sha256": "a6c906a18778322e1d8d5223ced13e14ab3fb164734bdfbaf155ab1615c72315",
+  "scope": "one official input/weights; modeled memory and ideal PE issue groups",
+  "golden_archive": {
+    "file": "golden_reference.csv.gz",
+    "uncompressed_bytes": 11229708,
+    "compressed_bytes": 1730625,
+    "uncompressed_sha256": "483d19c7fa312640f74d247b02162dc7e57c7409348d851387b70ff3c81f74f5"
+  },
+  "total_compared_values": 22306702,
+  "invariant_useful_arithmetic_by_t": "PASS",
+  "cache_replay": "PASS",
+  "pe_mapping": "PASS",
+  "dataflow_replay": "PASS",
+  "plots": "PASS"
+}
